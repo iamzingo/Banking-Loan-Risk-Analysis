@@ -1,0 +1,10 @@
+USE banking_db;
+
+SELECT COUNT(*) FROM loan_applicants;
+
+select risk_category, count(*) as total
+from loan_applicants
+group by risk_category
+order by total desc;
+
+select * from loan_applicants limit 100;
